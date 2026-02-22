@@ -1,0 +1,18 @@
+[project]
+name = "r818-doa"
+version = "0.1.0"
+description = "R818 Real-Time Direction of Arrival (DOA) System"
+requires-python = ">=3.11"
+dependencies = [
+    "pyserial>=3.5",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["r818_doa"]
+
+[project.scripts]
+start = "r818_doa:main"
